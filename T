@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>LIC बीमा सलाहकार जानकारी</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f6f6f6;
+            margin: 0;
+            padding: 0;
+        }
+        .box {
+            max-width: 600px;
+            margin: auto;
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 12px;
+            margin-top: 20px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.15);
+        }
+        h2 {
+            text-align: center;
+            color: #1a237e;
+            margin-bottom: 10px;
+        }
+        p {
+            line-height: 1.6;
+            font-size: 16px;
+        }
+        .highlight {
+            background: #e8eaf6;
+            padding: 8px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+        .btn {
+            display: block;
+            text-align: center;
+            background: #25D366;
+            color: #fff;
+            padding: 14px;
+            border-radius: 8px;
+            font-size: 18px;
+            text-decoration: none;
+            margin-top: 20px;
+            font-weight: bold;
+        }
+        .footer {
+            text-align: center;
+            font-size: 13px;
+            color: #666;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h2>LIC बीमा सलाहकार (Beema Sakhi)</h2>
+
+    <p>महिलाओं व पुरुषों के लिए एक सम्मानजनक अवसर, जिसमें आप अपने खाली समय का उपयोग करके लोगों को बीमा से जोड़ने का कार्य कर सकती/सकते हैं।</p>
+
+    <div class="highlight">
+        <p><b>योग्यता:</b> 10वीं पास</p>
+        <p><b>आयु:</b> 18 से 70 वर्ष</p>
+        <p><b>स्टाइपेंड उपलब्ध:</b> 3 वर्ष तक (नियम व शर्तें लागू)</p>
+        <p><b>सुविधा:</b> घर बैठे / खाली समय में काम करने का सुनहरा अवसर</p>
+    </div>
+
+    <p><b>संपर्क करें:</b><br>
+    अमित कुमार<br>
+    LIC Development Officer<br>
+    मोबाइल: 8439404436</p>
+
+    <a class="btn" href="https://wa.me/918439404436?text=Hi%20Amit%20ji,%20I%20want%20to%20know%20about%20LIC%20Advisor%20(Beema%20Sakhi)%20Opportunity." target="_blank">
+        WhatsApp पर संपर्क करें
+    </a>
+
+    <p class="footer">यह पेज केवल सूचना हेतु है। सभी नियम एवं शर्तें LIC के अनुसार लागू होंगी।</p>
+</div>
+
+</body>
+</html>
